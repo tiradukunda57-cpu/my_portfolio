@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0;
+    margin: 0;
+
+}
+nav {
+    background: black;
+    color: white;
+    padding: 15px;
+    justify-content: space-between;
+    display: flex;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+}
+.hello{
+    background: lightgray;
+    text-align: center;
+    padding: 100px;
+
+}
+section{
+    padding: 50px;
+}
+footer{
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
